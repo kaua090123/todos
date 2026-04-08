@@ -1,0 +1,10 @@
+carro1="Corsa";
+carro2="HB20";
+km1=88;
+km2=50;
+preço1=13;
+preço2=21;
+totalcarro1= km1*preço1;
+totalcarro2= km2*preço2;
+console.log("O carro", carro1,"teve o gasto de:" ,totalcarro1);
+console.log("O carro", carro2,"teve o gasto de:" ,totalcarro2);
